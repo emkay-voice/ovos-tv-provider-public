@@ -5,6 +5,7 @@ name: Guide
 on:
   schedule:
     - cron: "17 */4 * * *"
+    - cron: "41 5 * * 1"
   workflow_dispatch:
   push:
     branches: [main]
@@ -33,4 +34,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
       - run: python tools/check_channels.py
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule && github.run_number % 6 == 0
+        if: github.event_name != 'schedule' || github.event.schedule == '41 5 * * 1'
