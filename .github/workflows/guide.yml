@@ -1,0 +1,36 @@
+# What is on: a browser can't read the stations' own programmes, so they are put together here, a few times a day, in
+# guide.json on the branch "guide" (one commit, replaced each time). The channels are checked on Mondays.
+name: Guide
+
+on:
+  schedule:
+    - cron: "17 */4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [guide.py, tools/fetch_guide.py, .github/workflows/guide.yml]
+
+permissions:
+  contents: write
+
+concurrency: guide
+
+jobs:
+  guide:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          curl -fsSL "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/guide/guide.json" -o /tmp/old.json || true
+          mkdir /tmp/out && python tools/fetch_guide.py /tmp/old.json /tmp/out/guide.json
+      - run: |
+          cd /tmp/out && git init -q -b guide && git add guide.json
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "What is on"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/$GITHUB_REPOSITORY" guide
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: python tools/check_channels.py
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule && github.run_number % 6 == 0

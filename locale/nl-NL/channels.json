@@ -1,0 +1,25 @@
+{
+ "un": {
+  "name": "VN-tv",
+  "names": [
+   "vn tv",
+   "de vn zender",
+   "de zender van de verenigde naties"
+  ]
+ },
+ "eu": {
+  "name": "EU-tv",
+  "names": [
+   "eu tv",
+   "de eu zender",
+   "de zender van de europese unie"
+  ]
+ },
+ "euplus": {
+  "name": "EU-tv 2",
+  "names": [
+   "eu tv twee",
+   "de tweede eu zender"
+  ]
+ }
+}

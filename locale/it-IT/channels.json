@@ -1,0 +1,25 @@
+{
+ "un": {
+  "name": "TV dell'ONU",
+  "names": [
+   "la tv dell'onu",
+   "il canale dell'onu",
+   "il canale delle nazioni unite"
+  ]
+ },
+ "eu": {
+  "name": "TV dell'UE",
+  "names": [
+   "la tv dell'ue",
+   "il canale dell'ue",
+   "il canale dell'unione europea"
+  ]
+ },
+ "euplus": {
+  "name": "TV dell'UE 2",
+  "names": [
+   "il secondo canale dell'ue",
+   "la tv due dell'ue"
+  ]
+ }
+}

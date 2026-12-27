@@ -1,0 +1,25 @@
+{
+ "un": {
+  "name": "NBEren telebista",
+  "names": [
+   "nberen telebista",
+   "nberen kanala",
+   "nazio batuen kanala"
+  ]
+ },
+ "eu": {
+  "name": "EBren telebista",
+  "names": [
+   "ebren telebista",
+   "ebren kanala",
+   "europar batasunaren kanala"
+  ]
+ },
+ "euplus": {
+  "name": "EBren telebista 2",
+  "names": [
+   "ebren bigarren kanala",
+   "ebren bigarren telebista"
+  ]
+ }
+}

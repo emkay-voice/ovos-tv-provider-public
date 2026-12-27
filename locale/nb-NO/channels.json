@@ -1,0 +1,25 @@
+{
+ "un": {
+  "name": "FNs tv",
+  "names": [
+   "fn tv",
+   "fns tv",
+   "fn kanalen"
+  ]
+ },
+ "eu": {
+  "name": "EUs tv",
+  "names": [
+   "eu tv",
+   "eus tv",
+   "eu kanalen"
+  ]
+ },
+ "euplus": {
+  "name": "EUs tv 2",
+  "names": [
+   "eu tv to",
+   "den andre eu kanalen"
+  ]
+ }
+}

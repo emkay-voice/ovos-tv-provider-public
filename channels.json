@@ -1,0 +1,26 @@
+[
+ {
+  "id": "un",
+  "kind": "player",
+  "url": "https://cdnapisec.kaltura.com/p/2503451/embedPlaykitJs/uiconf_id/49754663?iframeembed=true&entry_id=1_gb6tjmle&config%5Bplayback%5D=%7B%22autoplay%22%3Atrue%7D",
+  "site": "https://webtv.un.org",
+  "why": "The UN offers its player to be embedded on other sites; the stream itself needs a licence agreement",
+  "sender": "UN Web TV"
+ },
+ {
+  "id": "eu",
+  "kind": "stream",
+  "url": "https://streams.prd.commavservices.eu/live/ebs/index.m3u8",
+  "site": "https://audiovisual.ec.europa.eu/en/ebs/both",
+  "why": "May be reused with the source named (Commission Decision of 12 December 2011)",
+  "sender": "© European Union – EBS"
+ },
+ {
+  "id": "euplus",
+  "kind": "stream",
+  "url": "https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8",
+  "site": "https://audiovisual.ec.europa.eu/en/ebs/both",
+  "why": "May be reused with the source named (Commission Decision of 12 December 2011)",
+  "sender": "© European Union – EBS+"
+ }
+]
