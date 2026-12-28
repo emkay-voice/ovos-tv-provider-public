@@ -3,7 +3,7 @@ import json
 
 import pytest
 from conftest import ROOT
-from ovos_skill_tv.provider import PLAYER, fits
+from ovos_media_provider_tv.provider import PLAYER, fits
 
 from ovos_tv_provider_public import AGAIN, CHANNELS, FRESH, PublicProvider, guide
 

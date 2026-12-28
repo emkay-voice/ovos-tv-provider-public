@@ -12,14 +12,14 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-"""Public institutions' own television for ovos-skill-tv: the United Nations and the European Union, with what is on.
+"""Public institutions' own television for ovos-media-provider-tv: the United Nations and the European Union, with what is on.
 Each is shown the way its sender allows (channels.json, README.md): the UN in its own player, the EU as a stream."""
 import json
 import logging
 import time
 from pathlib import Path
 
-from ovos_skill_tv.provider import Channel, Programme, TVProvider
+from ovos_media_provider_tv.provider import Channel, Programme, TVProvider
 
 from . import guide
 

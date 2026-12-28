@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-tv-provider-public"
-version = "0.1.0a1"
-description = "Television from public institutions for ovos-skill-tv: the United Nations and the European Union, with what is on. Each is shown the way its sender allows."
+version = "0.1.0a2"
+description = "Television from public institutions for ovos-media-provider-tv: the United Nations and the European Union, with what is on. Each is shown the way its sender allows."
 readme = "README.md"
 license = {text = "Apache-2.0"}
 authors = [{name = "emkay-voice"}]
@@ -21,7 +21,7 @@ classifiers = [
     "Topic :: Multimedia :: Sound/Audio :: Speech",
 ]
 dependencies = [
-    "ovos-skill-tv>=0.1.0a1",
+    "ovos-media-provider-tv>=0.1.0a1",
     "requests",
 ]
 

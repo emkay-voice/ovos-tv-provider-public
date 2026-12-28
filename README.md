@@ -1,7 +1,9 @@
 # <img src='https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-public/main/icon.png' card_color='#006978' width='50' height='50' style='vertical-align:bottom'/> UN & EU for TV
 
-The United Nations' and the European Union's own television, for [ovos-skill-tv](https://github.com/emkay-voice/ovos-skill-tv).
+The United Nations' and the European Union's own television, for [ovos-media-provider-tv](https://github.com/emkay-voice/ovos-media-provider-tv).
 Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS with a screen that shows web pages.
+
+"Play …" works with that alone. [ovos-skill-tv](https://github.com/emkay-voice/ovos-skill-tv) adds the rest of a television: "show …", "next channel", what is on, and other rooms.
 
 This is an alpha.
 
