@@ -1,0 +1,17 @@
+{
+ "skill_id": "ovos-tv-provider-public.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-tv-provider-public",
+ "package_name": "ovos-tv-provider-public",
+ "pip_spec": "ovos-tv-provider-public",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "ONU i UE",
+ "description": "La televisió de les Nacions Unides i de la Unió Europea, en directe, amb la programació.",
+ "examples": [],
+ "tags": [
+  "emkay",
+  "television",
+  "tv guide"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-public/main/icon.png"
+}
